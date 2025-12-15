@@ -1,0 +1,12 @@
+{% extends "index.html" %}
+{% block title %} Home page  {% endblock %} 
+{% block content %}
+<ul>
+  {% for item in mylist%}
+  <li>{{item}}</li>
+  
+</ul>
+{% endfor %}
+<p>{{mylist}}</p>
+
+{% endblock %}
